@@ -310,6 +310,7 @@ main:focus {
 .link-card[data-brand="instagram"] { --brand: #ff7a59; }
 .link-card[data-brand="x"] { --brand: #ffffff; }
 .link-card[data-brand="discord"] { --brand: #5865f2; }
+.link-card[data-brand="mal"] { --brand: #7ea2ff; }
 
 .icon {
   width: 46px;
@@ -339,6 +340,11 @@ main:focus {
 .link-card[data-brand="discord"] .icon {
   background: rgba(88, 101, 242, 0.2);
   color: #c5cbff;
+}
+
+.link-card[data-brand="mal"] .icon {
+  background: rgba(46, 81, 162, 0.28);
+  color: #d5e2ff;
 }
 
 .link-card[data-brand="tiktok"] .icon {
